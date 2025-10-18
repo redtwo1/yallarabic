@@ -1,0 +1,13 @@
+# IntelliJ / Android
+/.idea
+*.iml
+/build/
+/.gradle/
+/local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+out/
